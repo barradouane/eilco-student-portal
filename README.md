@@ -4,6 +4,18 @@
 
 Le portail réunit sur une même page les informations de l’école et les accès utilisés au quotidien. Un étudiant peut consulter les événements à venir, ouvrir son emploi du temps et retrouver ses supports de cours.
 
+## Une page pour préparer sa journée
+
+```mermaid
+flowchart TD
+    A["Accueil EILCO"] --> B["Vie du campus"]
+    A --> C["Services universitaires"]
+    B --> D["Actualités et événements"]
+    B --> E["Agenda et dates importantes"]
+    C --> F["Moodle et Nextcloud"]
+    C --> G["Emploi du temps et absences"]
+```
+
 ## Parcours étudiant
 
 | Besoin | Composant |
@@ -19,8 +31,8 @@ Le portail réunit sur une même page les informations de l’école et les acc�
 ## Démarrage local
 
 ```bash
-git clone https://github.com/barradouane/projet_tech.git
-cd projet_tech
+git clone https://github.com/barradouane/eilco-student-portal.git
+cd eilco-student-portal
 npm ci
 npm start
 ```
